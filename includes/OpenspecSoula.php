@@ -175,7 +175,8 @@ final class OpenspecSoula {
      * @return void
      */
     public function init_classes() {
-        $this->container['scripts'] = new Assets();
+        $this->container['scripts']   = new Assets();
+        $this->container['templates'] = new Templates();
     }
 
     /**
